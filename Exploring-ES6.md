@@ -1,0 +1,1 @@
+https://leanpub.com/exploring-es6/read#leanpub-auto-what-you-need-to-know-about-this-book
